@@ -1,0 +1,24 @@
+{
+  "remote_probe": {
+    "dataset_id": "TigerResearch/tigerbot-superclue-c3-zh-5k",
+    "split": "train[:20]",
+    "hf_endpoint": "https://hf-mirror.com",
+    "hf_token_set": false,
+    "remote_ok": true,
+    "num_rows": 20,
+    "sample_keys": [
+      "instruction",
+      "input",
+      "output"
+    ],
+    "error": "",
+    "dataset_sha": "f5f9da2e2355576c1941efb4a16dfa59bd6e2a7f"
+  },
+  "local_probe": {
+    "local_ok": false,
+    "path": "",
+    "num_rows": 0,
+    "error": "SUPERCLUE_LOCAL_JSON not set"
+  },
+  "next_action": "remote_ready"
+}

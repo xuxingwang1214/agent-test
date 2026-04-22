@@ -1,0 +1,14 @@
+{
+  "benchmark": "SuperCLUE-subset-api",
+  "mode": "official_api",
+  "api_provider": "dashscope",
+  "api_used": true,
+  "num_samples": 20,
+  "exact_match": 0.0,
+  "contains_match": 0.2,
+  "api_allow_partial": true,
+  "api_error_count": 0,
+  "api_error_rate": 0.0,
+  "avg_steps": 1,
+  "done_reason": "completed"
+}
